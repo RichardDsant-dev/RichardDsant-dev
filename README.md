@@ -1,16 +1,14 @@
-## Hi there 👋
+# Olá, eu sou o Richard 👋
 
-<!--
-**RichardDsant-dev/RichardDsant-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Engenharia de Software na FIAP, com interesse em Dados e Desenvolvimento de Software.
+Em busca da minha primeira oportunidade de estágio em tecnologia.
 
-Here are some ideas to get you started:
+🔗 **Portfólio:** https://richarddsant-dev.github.io
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💼 **LinkedIn:** https://www.linkedin.com/in/richard-dsant/
+
+**Tecnologias que estou desenvolvendo:** Python · SQL · PostgreSQL · JavaScript · React
+
+## Projetos
+- [Rede SUMAÚMA](https://github.com/RichardDsant-dev/SUMAUMA_GS): monitoramento climático e prevenção de queimadas em Python (em equipe)
+- [Smart Sense Cam](https://github.com/RichardDsant-dev/smart-sense-cam-sprint-4): página em React de uma câmera inteligente (em equipe)
